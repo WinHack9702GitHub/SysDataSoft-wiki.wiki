@@ -1,3 +1,3 @@
-# Welcome to the SysDataSoft wiki!
-## Recommended pages:
+# Добро пожаловать на вики SysDataSoft!
+## Рекоменндовано:
 [SysDataOS](SysDataOS)
