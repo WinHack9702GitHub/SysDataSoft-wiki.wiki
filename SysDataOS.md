@@ -1,9 +1,8 @@
 # SysDataOS
-SysDataOS - a OS,that created from Windows XP.
-A last build of SysDataOS is a SysDataOS 1.1 Pre-RTM 2.
-Site:https://sites.google.com/view/sysdataos
-## SysDataOS App Store
-A working app store for SysDataOS.
-To install app you need to go to SysDataOS App Store,enter app ID,and after this install the app.
-## XPUnzip (or WinXPUnzip)
-XPUnzip (or WinXPUnzip) it's a app,that gets access to files in the Windows XP installation Image.It's usings also in SysDataOS.
+SysDataOS — ОС, созданная на основе Windows XP. Последней сборкой SysDataOS является SysDataOS 1.1 Pre-RTM 2. Сайт: [https://sites.google.com/view/sysdataos .](https://sites.google.com/view/sysdataos)
+
+## Магазин приложений SysDataOS
+Работающий магазин приложений для SysDataOS. Чтобы установить приложение, вам нужно зайти в SysDataOS App Store, ввести идентификатор приложения и после этого установить приложение.
+
+## XPUnzip (или WinXPUnzip)
+XPUnzip (или WinXPUnzip) — это приложение, которое получает доступ к файлам в установочном образе Windows XP. Оно также используется в SysDataOS.
